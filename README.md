@@ -157,18 +157,6 @@ Actively building and shipping new AI-driven projects — check back for updates
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sisirats005-ux&theme=tokyonight&hide_border=true&ring=6366f1&fire=6366f1" />
-
-</div>
-
----
-
 ## Connect With Me
 
 <div align="center">
