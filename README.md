@@ -4,6 +4,9 @@
 
 <br/>
 
+<a href="https://sisirats005-ux.github.io/sisirats005-ux/">
+  <img src="https://img.shields.io/badge/Portfolio-Live-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 <a href="https://linkedin.com/in/sisirats">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
@@ -158,6 +161,8 @@ Actively building and shipping new AI-driven projects — check back for updates
 ---
 
 ## Connect With Me
+
+🌐 **Live portfolio:** [https://sisirats005-ux.github.io/sisirats005-ux/](https://sisirats005-ux.github.io/sisirats005-ux/)
 
 <div align="center">
 
